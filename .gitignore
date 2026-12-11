@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Env & state
+fsb.env
+.env
+welcome_msgs.json
+
+# Session files
+*.session*
+sessions/
+
+# Logs
+logs/
+*.log
